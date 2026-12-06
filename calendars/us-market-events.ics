@@ -887,17 +887,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earn-MU-20261216@us-market-events
 DTSTAMP:20261017T100208Z
-SUMMARY:📈 Micron MU 财报 Q1 FY2027（预估·盘后）
-DESCRIPTION:美股盘后财报窗口（具体时间以公司 IR 为准）。日期为预估，可能调整，请以公司公告为准。Wall Street Horizon
-  UNCONFIRMED：2026-12-23（此前日历约 12-16；上季 Q4 FY2026 已于 2026-09-30 发布）。请以 Micr
- on IR 为准。
-DTSTART;TZID=America/New_York:20261223T160000
-DTEND;TZID=America/New_York:20261223T170000
+SUMMARY:📈 Micron MU 财报 Q1 FY2027（盘后·确认）
+DESCRIPTION:Micron IR 公告（2026-11-19）：将于 2026-12-17（周四）发布 fiscal first qua
+ rter（Q1 FY2027）业绩，财报电话会 2:30 p.m. Mountain time（4:30 p.m. Eastern）。此前日历预
+ 估 2026-12-23（更早约 12-16）已按该公告更正。来源：https://investors.micron.com/news/pres
+ s-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-
+ on-December-17-2026/
+DTSTART;TZID=America/New_York:20261217T160000
+DTEND;TZID=America/New_York:20261217T173000
 CATEGORIES:EARNINGS,MU
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:📈 Micron MU 财报 Q1 FY2027（预估·盘后）
+DESCRIPTION:📈 Micron MU 财报 Q1 FY2027（盘后·确认）
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
